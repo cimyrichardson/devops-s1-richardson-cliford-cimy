@@ -31,3 +31,7 @@ docs/charte-collaboration.md
 ## Contributeur
 
 - Richardson Cliford CIMY
+
+## Documentation
+
+- [Charte de collaboration](docs/charte-collaboration.md)
