@@ -1,0 +1,7 @@
+# Retour d’expérience
+
+Lors de la préparation de la documentation du projet, la difficulté principale a été de partir d’un dépôt très léger, sans application ni commandes de lancement propres à un langage. Il fallait éviter d’inventer des prérequis ou des étapes de démarrage qui n’auraient pas correspondu au contenu réel. Une autre difficulté a été de structurer une collaboration claire : les règles de branches, les commits, les revues et la résolution des conflits devaient être assez concrètes pour être appliquées par l’équipe.
+
+Pour résoudre ces problèmes, j’ai d’abord examiné les fichiers et l’historique Git afin d’identifier ce qui était réellement disponible. J’ai limité le guide de démarrage aux prérequis vérifiés et aux opérations Git pertinentes, puis rédigé une charte avec des conventions explicites et des exemples de commandes. Les changements ont été séparés en deux commits cohérents : l’un pour relier la charte depuis le README, l’autre pour décrire le flux de travail. Enfin, la branche dédiée a été publiée après vérification de l’état Git et du diff.
+
+La pratique DevOps retenue est de livrer des changements petits, traçables et relus, plutôt que de regrouper plusieurs sujets dans une modification opaque. Une documentation fiable, des conventions partagées, des commits atomiques et une branche publiée facilitent la revue, la collaboration et l’intégration continue. Cette démarche améliore la qualité tout en rendant les décisions et les modifications compréhensibles par les autres contributeurs.
