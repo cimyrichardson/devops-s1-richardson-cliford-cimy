@@ -1,5 +1,13 @@
 # Charte de collaboration
 
+## Flux de travail
+
+1. Créer une branche à partir de `main`.
+2. Effectuer les modifications et les valider dans des commits atomiques.
+3. Ouvrir une pull request vers `main`.
+4. Résoudre les éventuels commentaires ou conflits.
+5. Fusionner uniquement après approbation et passage des vérifications.
+
 ## Convention de nommage des branches
 
 Les branches doivent être créées depuis `main` et suivre le format suivant :
